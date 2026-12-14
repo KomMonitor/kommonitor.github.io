@@ -5,6 +5,20 @@
 # Add new entries at the TOP of this list when a version is released.
 
 - component: "Web-Client"
+  version: "5.2.1"
+  date: 2026-12-14
+  page: "/releases/web-client.html"
+  anchor: "521-14122026"
+  summary: "Korrektur der Durchschnittsberechnung im Reporting bei NoData-Werten"
+
+- component: "Web-Client"
+  version: "4.5.1"
+  date: 2026-12-14
+  page: "/releases/web-client.html"
+  anchor: "451-14122026"
+  summary: "Korrektur der Durchschnittsberechnung im Reporting bei NoData-Werten"
+
+- component: "Web-Client"
   version: "5.2.0"
   date: 2026-12-11
   page: "/releases/web-client.html"

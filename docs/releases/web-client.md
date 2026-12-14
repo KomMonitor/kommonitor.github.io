@@ -3,7 +3,7 @@ layout: default
 title: Web-Client
 parent: Release Info
 nav_order: 1
-date: 2026-12-13
+date: 2026-12-14
 description: Release-Informationen für den KomMonitor Web-Client
 ---
 
@@ -24,6 +24,18 @@ Hier finden Sie eine detaillierte Übersicht der wichtigsten Neuerungen, Verbess
 ---
 
 ## Version 5.2.x
+
+### 5.2.1 (14.12.2026)
+{: .no_toc }
+
+#### Fehlerbehebungen
+{: .no_toc }
+
+##### Reporting – Durchschnittsberechnung:
+{: .no_toc }
+Der Durchschnittswert über alle Raumeinheiten einer Raumebene (sowie der Durchschnitt der Selektion) wurde fehlerhaft berechnet, sobald für einzelne Raumeinheiten keine Daten (NoData) vorlagen, und konnte dadurch sogar negative Werte ergeben. Durchschnitte werden nun korrekt ausschließlich über Raumeinheiten mit gültigen Werten gebildet.
+
+---
 
 ### 5.2.0 (11.12.2026)
 {: .no_toc }
@@ -221,6 +233,18 @@ Implementierung eines asynchronen Lade-Konzepts („Preview-First"): Berichtssei
 ---
 
 ## Version 4.5.x
+
+### 4.5.1 (14.12.2026)
+{: .no_toc }
+
+#### Fehlerbehebungen
+{: .no_toc }
+
+##### Reporting – Durchschnittsberechnung:
+{: .no_toc }
+Der Durchschnittswert über alle Raumeinheiten einer Raumebene (sowie der Durchschnitt der Selektion) wurde fehlerhaft berechnet, sobald für einzelne Raumeinheiten keine Daten (NoData) vorlagen, und konnte dadurch sogar negative Werte ergeben. Durchschnitte werden nun korrekt ausschließlich über Raumeinheiten mit gültigen Werten gebildet.
+
+---
 
 ### 4.5.0 (13.12.2026)
 {: .no_toc }

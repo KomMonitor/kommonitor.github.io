@@ -27,7 +27,7 @@ Hier finden Sie Informationen zu den neuesten Funktionen, Verbesserungen und Kor
 
 | Dienst | Beschreibung | Aktuelle Version | Link |
 | :--- | :--- | :--- | :--- |
-| **Web-Client** | Die Benutzeroberfläche für Endanwender*innen. | v5: `5.2.0` / v4: `4.5.0` | [Release Info Web-Client](./web-client.md) |
+| **Web-Client** | Die Benutzeroberfläche für Endanwender*innen. | v5: `5.2.1` / v4: `4.5.1` | [Release Info Web-Client](./web-client.md) |
 | **Data Management API** | Die zentrale Schnittstelle zur Datenverwaltung. | `5.2.8` | [Release Info Data Management](./data-management.md) |
 | **Processes API** | OGC-konforme Schnittstelle zur Prozess-Orchestrierung. | `1.1.3` | [Release Info Processes API](./processes-api.md) |
 | **Spatial Data Processor** | Spezialisierter Dienst für komplexe räumliche Analysen. | `1.1.3` | [Release Info Spatial Data Processor](./spatial-data-processor.md) |
