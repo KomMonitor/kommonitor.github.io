@@ -4,6 +4,20 @@
 # lowercase, replace spaces with hyphens. Example: "1.1.3 (Juli 2026)" → "113-juli-2026".
 # Add new entries at the TOP of this list when a version is released.
 
+- component: "Web-Client"
+  version: "5.2.0"
+  date: 2026-12-11
+  page: "/releases/web-client.html"
+  anchor: "520-11122026"
+  summary: "Neue Funktion zur Kartenbeschriftung von Indikatoren mit intelligenter Beschriftungspositionierung"
+
+- component: "Web-Client"
+  version: "4.5.0"
+  date: 2026-12-13
+  page: "/releases/web-client.html"
+  anchor: "450-13122026"
+  summary: "Neue Funktion zur Kartenbeschriftung von Indikatoren mit intelligenter Beschriftungspositionierung"
+
 - component: "Importer API"
   version: "4.2.5"
   date: 2026-11-25

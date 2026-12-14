@@ -3,7 +3,7 @@ layout: default
 title: Web-Client
 parent: Release Info
 nav_order: 1
-date: 2026-11-19
+date: 2026-12-13
 description: Release-Informationen für den KomMonitor Web-Client
 ---
 
@@ -20,6 +20,35 @@ Release Informationen für den KomMonitor Web-Client.
 {:toc}
 
 Hier finden Sie eine detaillierte Übersicht der wichtigsten Neuerungen, Verbesserungen und architektonischen Änderungen des KomMonitor Web-Clients.
+
+---
+
+## Version 5.2.x
+
+### 5.2.0 (11.12.2026)
+{: .no_toc }
+
+#### Neue Features
+{: .no_toc }
+
+##### Kartenbeschriftungen für Indikatoren:
+{: .no_toc }
+Indikatorwerte können nun direkt als Beschriftungen in der Karte angezeigt werden. Die neue Funktion basiert auf der Bibliothek `leaflet-mapwithlabels` und bietet umfangreiche Konfigurationsmöglichkeiten: Schriftgröße, Farbe, Fettschrift, Silbentrennung (Deutsch/Englisch) und Zeilenumbruch sind einstellbar. Die Beschriftungen werden über eine neue Label-Werkzeugleiste (statt einzelner Schalter) gesteuert.
+
+##### Intelligente Beschriftungspositionierung:
+{: .no_toc }
+Für eine optimale Lesbarkeit kommt ein mehrstufiger Positionierungsalgorithmus zum Einsatz: Für unregelmäßige Polygone wird die Polylabel-Methode (nach Mapbox) verwendet; überlappende Beschriftungen werden durch iteratives Verkleinern der Schriftgröße aufgelöst; benachbarte Beschriftungen werden in ihrer Schriftgröße angeglichen. Liegt eine Beschriftung außerhalb der Geometrie, wird eine gestrichelte Verbindungslinie angezeigt.
+
+##### Kartenkonfiguration:
+{: .no_toc }
+Die Hintergrundfarbe des Kartencontainers sowie die Zoom-Stufen sind nun feiner konfigurierbar.
+
+#### Fehlerbehebungen
+{: .no_toc }
+
+##### Beschriftungspositionierung bei konkaven Polygonen:
+{: .no_toc }
+Korrektur des Punkt-in-Polygon-Tests, der bei konkaven Polygonen zu falsch platzierten Beschriftungen führen konnte.
 
 ---
 
@@ -188,6 +217,35 @@ Die Skriptverwaltung unterstützt explizite Raumebenen-Auswahl (auch mehrere Ebe
 ##### Reporting-Performance:
 {: .no_toc }
 Implementierung eines asynchronen Lade-Konzepts („Preview-First"): Berichtsseiten zeigen sofort eine Vorschau, während Geodaten im Hintergrund geladen werden. Dies reduziert die wahrgenommene Ladezeit bei umfangreichen Berichten erheblich.
+
+---
+
+## Version 4.5.x
+
+### 4.5.0 (13.12.2026)
+{: .no_toc }
+
+#### Neue Features
+{: .no_toc }
+
+##### Kartenbeschriftungen für Indikatoren:
+{: .no_toc }
+Indikatorwerte können nun direkt als Beschriftungen in der Karte angezeigt werden. Die neue Funktion basiert auf der Bibliothek `leaflet-mapwithlabels` und bietet umfangreiche Konfigurationsmöglichkeiten: Schriftgröße, Farbe, Fettschrift, Silbentrennung (Deutsch/Englisch) und Zeilenumbruch sind einstellbar. Die Beschriftungen werden über eine neue Label-Werkzeugleiste gesteuert.
+
+##### Intelligente Beschriftungspositionierung:
+{: .no_toc }
+Für eine optimale Lesbarkeit kommt ein mehrstufiger Positionierungsalgorithmus zum Einsatz: Für unregelmäßige Polygone wird die Polylabel-Methode verwendet; überlappende Beschriftungen werden durch iteratives Verkleinern der Schriftgröße aufgelöst; benachbarte Beschriftungen werden in ihrer Schriftgröße angeglichen. Liegt eine Beschriftung außerhalb der Geometrie, wird eine gestrichelte Verbindungslinie angezeigt.
+
+##### Kartenkonfiguration:
+{: .no_toc }
+Die Hintergrundfarbe des Kartencontainers sowie die Zoom-Stufen sind nun feiner konfigurierbar.
+
+#### Fehlerbehebungen
+{: .no_toc }
+
+##### Beschriftungspositionierung bei konkaven Polygonen:
+{: .no_toc }
+Korrektur des Punkt-in-Polygon-Tests, der bei konkaven Polygonen zu falsch platzierten Beschriftungen führen konnte.
 
 ---
 
