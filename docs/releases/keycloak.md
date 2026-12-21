@@ -25,6 +25,28 @@ Hier finden Sie eine Übersicht der wichtigsten Neuerungen, Fehlerbehebungen und
 
 ## Version 26.8.x
 
+### 26.8.4 (21.12.2026)
+{: .no_toc }
+
+#### Änderungen
+{: .no_toc }
+
+##### Keycloak-Version:
+{: .no_toc }
+Aktualisierung der eingesetzten Keycloak-Version auf die Patch-Version 26.8.4 zum Fix von CVE-2026-127227. 
+Siehe [Informationen zu CVE-2026-127227](../security/cve-informationen.html#cve-2026-127227).
+
+### 26.8.3 (21.12.2026)
+{: .no_toc }
+
+#### Änderungen
+{: .no_toc }
+
+##### Keycloak-Version:
+{: .no_toc }
+Aktualisierung der eingesetzten Keycloak-Version auf die Patch-Version 26.8.3 zum Fix von CVE-2026-127227. 
+Siehe [Informationen zu CVE-2026-127227](../security/cve-informationen.html#cve-2026-127227).
+
 ### 26.8.2 (13.11.2026)
 {: .no_toc }
 

@@ -3,6 +3,19 @@
 # Anchor computation: take the heading text, remove . ( ) & , — keep letters/digits/spaces/hyphens,
 # lowercase, replace spaces with hyphens. Example: "1.1.3 (Juli 2026)" → "113-juli-2026".
 # Add new entries at the TOP of this list when a version is released.
+- component: "Keycloak"
+  version: "26.8.4"
+  date: 2026-12-21
+  page: "/releases/keycloak.html"
+  anchor: "2684-21122026"
+  summary: "Aktualisierung auf Keycloak Patch-Version 26.8.4 zum Fix von CVE-2026-127227"
+
+- component: "Keycloak"
+  version: "26.8.3"
+  date: 2026-12-21
+  page: "/releases/keycloak.html"
+  anchor: "2683-21122026"
+  summary: "Aktualisierung auf Keycloak Patch-Version 26.8.3 zum Fix von CVE-2026-127227"
 
 - component: "Web-Client"
   version: "5.2.1"
