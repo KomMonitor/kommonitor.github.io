@@ -3,7 +3,7 @@ layout: default
 title: Client Config API
 parent: Release Info
 nav_order: 8
-date: 2026-05-01
+date: 2026-12-21
 description: Release-Informationen für die KomMonitor Client Config API
 ---
 
@@ -23,6 +23,18 @@ Hier finden Sie eine Übersicht der wichtigsten Neuerungen, Fehlerbehebungen und
 
 ---
 ## Version 2.2.x
+
+### 2.2.2 (21.12.2026)
+{: .no_toc }
+
+#### Fehlerbehebungen
+{: .no_toc }
+
+##### Sicherheit: 
+{: .no_toc }
+Das Docker-Basis-Image wurde auf Node.js 26.15.1 angehoben, um die kritische Sicherheitslücke [CVE-2026-143945](../security/cve-informationen.md#cve-2026-143945) zu schließen. Ein Update wird dringend empfohlen.
+
+---
 
 ### 2.2.1 (29.05.2026)
 {: .no_toc }
