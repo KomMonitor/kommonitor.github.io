@@ -22,31 +22,6 @@ Release Informationen für die KomMonitor Client Config API.
 Hier finden Sie eine Übersicht der wichtigsten Neuerungen, Fehlerbehebungen und technischen Optimierungen der Client Config API ab Version 1.0.0.
 
 ---
-
-## Version 2.3.x
-
-### 2.3.0-SNAPSHOT (29.05.2026)
-{: .no_toc }
-
-#### Neue Features
-{: .no_toc }
-
-##### Dashboards Konfiguration: 
-{: .no_toc }
-Es wurden neue Endpunkte für die Konfiguration von Dashboards hinzugefügt. Hierzu wurde auch die OpenAPI-Spezifikation entsprechend aktualisiert. Dashboard-Konfigurationen werden als separate JSON-Dateien, die per ID identifiziert werde, abgespeichert.
-
-#### Änderungen
-{: .no_toc }
-
-##### Dashboard-Erstellung: 
-{: .no_toc }
-Das Antwortverhalten bei der Erstellung von Dashboards wurde angepasst.
-
-##### Infrastruktur: 
-{: .no_toc }
-Die Docker-Compose Konfiguration für Keycloak wurde aktualisiert.
-
----
 ## Version 2.2.x
 
 ### 2.2.1 (29.05.2026)
